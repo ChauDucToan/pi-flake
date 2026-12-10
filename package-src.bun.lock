@@ -19,19 +19,19 @@
       "name": "p2",
       "version": "0.0.3",
       "dependencies": {
-        "@earendil-works/chord": "1.8.0",
-        "@earendil-works/design-tokens": "0.1.2",
+        "@earendil-works/chord": "1.9.1",
+        "@earendil-works/design-tokens": "0.1.3",
         "@earendil-works/elanor-fonts": "0.1.0",
         "@earendil-works/elanor-icons-react": "0.1.0",
-        "@earendil-works/elanor-react": "0.1.4",
-        "@earendil-works/pi-ai": "1.8.0",
-        "@earendil-works/pi-codemode": "1.8.0",
-        "@earendil-works/pi-durable": "1.8.0",
-        "@earendil-works/pi-env": "1.8.0",
-        "@earendil-works/pi-mcp": "1.8.0",
-        "@earendil-works/pi-schema": "1.8.0",
-        "@earendil-works/pi-telemetry": "1.8.0",
-        "@earendil-works/pi-tui": "1.8.0",
+        "@earendil-works/elanor-react": "0.1.6",
+        "@earendil-works/pi-ai": "1.9.1",
+        "@earendil-works/pi-codemode": "1.9.1",
+        "@earendil-works/pi-durable": "1.9.1",
+        "@earendil-works/pi-env": "1.9.1",
+        "@earendil-works/pi-mcp": "1.9.1",
+        "@earendil-works/pi-schema": "1.9.1",
+        "@earendil-works/pi-telemetry": "1.9.1",
+        "@earendil-works/pi-tui": "1.9.1",
         "@mermaid-js/tiny": "12.4.0",
         "diff": "8.0.4",
         "discord.js": "14.28.1",
@@ -55,35 +55,6 @@
         "typescript": "5.9.3",
       },
     },
-    "apps/p3": {
-      "name": "@earendil-works/p3",
-      "version": "0.0.1",
-      "bin": {
-        "p3": "dist/p3.js",
-      },
-      "dependencies": {
-        "@earendil-works/chord": "1.8.0",
-        "@earendil-works/design-tokens": "0.1.2",
-        "@earendil-works/elanor-fonts": "0.1.0",
-        "@earendil-works/elanor-icons-react": "0.1.0",
-        "@earendil-works/elanor-react": "0.1.4",
-        "@earendil-works/pi-ai": "1.8.0",
-        "@earendil-works/pi-durable": "1.8.0",
-        "@earendil-works/pi-env": "1.8.0",
-        "@earendil-works/pi-schema": "1.8.0",
-        "@earendil-works/pi-telemetry": "1.8.0",
-        "esbuild": "0.28.2",
-        "marked": "18.0.11",
-        "react": "19.3.0",
-        "react-dom": "19.3.0",
-        "ws": "8.21.0",
-        "yaml": "2.9.0",
-      },
-      "devDependencies": {
-        "@types/react": "19.2.14",
-        "@types/react-dom": "19.2.3",
-      },
-    },
     "apps/p4": {
       "name": "@earendil-works/p4",
       "version": "0.0.1",
@@ -91,37 +62,39 @@
         "p4": "dist/p4.js",
       },
       "dependencies": {
-        "@base-ui/react": "1.8.0",
-        "@earendil-works/chord": "1.8.0",
-        "@earendil-works/design-tokens": "0.1.2",
+        "@base-ui/react": "1.9.0",
+        "@earendil-works/chord": "1.9.1",
+        "@earendil-works/design-tokens": "0.1.3",
         "@earendil-works/elanor-fonts": "0.1.0",
         "@earendil-works/elanor-icons-react": "0.1.0",
-        "@earendil-works/elanor-react": "0.1.4",
-        "@earendil-works/pi-ai": "1.8.0",
-        "@earendil-works/pi-codemode": "1.8.0",
-        "@earendil-works/pi-durable": "1.8.0",
+        "@earendil-works/elanor-react": "0.1.6",
+        "@earendil-works/pi-ai": "1.9.1",
+        "@earendil-works/pi-codemode": "1.9.1",
+        "@earendil-works/pi-durable": "1.9.1",
+        "@earendil-works/pi-env": "1.9.1",
         "@earendil-works/pi-images": "0.1.1",
-        "@earendil-works/pi-schema": "1.8.0",
+        "@earendil-works/pi-mcp": "1.9.1",
+        "@earendil-works/pi-schema": "1.9.1",
         "@fontsource-variable/inter": "5.3.0",
         "@types/react": "19.2.14",
         "@types/react-dom": "19.2.3",
         "esbuild": "0.28.2",
-        "marked": "18.0.11",
+        "marked": "18.3.0",
         "quickjs-wasi": "3.6.2",
         "react": "19.3.0",
         "react-dom": "19.3.0",
         "ws": "8.21.0",
       },
       "devDependencies": {
-        "@earendil-works/pi-telemetry": "1.8.0",
+        "@earendil-works/pi-telemetry": "1.9.1",
       },
     },
     "packages/agent": {
       "name": "@earendil-works/pi-agent-core",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "dependencies": {
-        "@earendil-works/pi-ai": "1.8.0",
-        "@earendil-works/pi-schema": "1.8.0",
+        "@earendil-works/pi-ai": "1.9.1",
+        "@earendil-works/pi-schema": "1.9.1",
       },
       "devDependencies": {
         "@types/node": "22.19.19",
@@ -130,7 +103,7 @@
     },
     "packages/ai": {
       "name": "@earendil-works/pi-ai",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "bin": {
         "pi-ai": "dist/cli.js",
       },
@@ -138,8 +111,8 @@
         "@anthropic-ai/sdk": "0.129.0",
         "@aws-sdk/client-bedrock-runtime": "3.1127.0",
         "@aws-sdk/credential-provider-node": "3.972.82",
-        "@earendil-works/pi-schema": "1.8.0",
-        "@earendil-works/pi-telemetry": "1.8.0",
+        "@earendil-works/pi-schema": "1.9.1",
+        "@earendil-works/pi-telemetry": "1.9.1",
         "@google/genai": "3.6.1",
         "@smithy/node-http-handler": "4.12.1",
         "http-proxy-agent": "9.1.0",
@@ -156,10 +129,10 @@
     },
     "packages/chord": {
       "name": "@earendil-works/chord",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "dependencies": {
-        "@earendil-works/pi-schema": "1.8.0",
-        "@earendil-works/pi-telemetry": "1.8.0",
+        "@earendil-works/pi-schema": "1.9.1",
+        "@earendil-works/pi-telemetry": "1.9.1",
       },
       "devDependencies": {
         "@types/react": "19.2.14",
@@ -188,7 +161,7 @@
     },
     "packages/codemode": {
       "name": "@earendil-works/pi-codemode",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "dependencies": {
         "quickjs-wasi": "3.6.2",
       },
@@ -198,17 +171,17 @@
     },
     "packages/coding-agent": {
       "name": "@earendil-works/pi-coding-agent",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "bin": {
         "pi": "dist/bundle/cli.js",
       },
       "dependencies": {
-        "@earendil-works/pi-agent-core": "1.8.0",
-        "@earendil-works/pi-ai": "1.8.0",
-        "@earendil-works/pi-codemode": "1.8.0",
-        "@earendil-works/pi-mcp": "1.8.0",
-        "@earendil-works/pi-schema": "1.8.0",
-        "@earendil-works/pi-tui": "1.8.0",
+        "@earendil-works/pi-agent-core": "1.9.1",
+        "@earendil-works/pi-ai": "1.9.1",
+        "@earendil-works/pi-codemode": "1.9.1",
+        "@earendil-works/pi-mcp": "1.9.1",
+        "@earendil-works/pi-schema": "1.9.1",
+        "@earendil-works/pi-tui": "1.9.1",
         "@silvia-odwyer/photon-node": "0.3.4",
         "brace-expansion": "5.0.12",
         "chalk": "6.0.0",
@@ -263,14 +236,14 @@
     },
     "packages/durable": {
       "name": "@earendil-works/pi-durable",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "dependencies": {
-        "@earendil-works/chord": "1.8.0",
-        "@earendil-works/pi-ai": "1.8.0",
-        "@earendil-works/pi-codemode": "1.8.0",
+        "@earendil-works/chord": "1.9.1",
+        "@earendil-works/pi-ai": "1.9.1",
+        "@earendil-works/pi-codemode": "1.9.1",
         "@earendil-works/pi-images": "0.1.1",
-        "@earendil-works/pi-schema": "1.8.0",
-        "@earendil-works/pi-telemetry": "1.8.0",
+        "@earendil-works/pi-schema": "1.9.1",
+        "@earendil-works/pi-telemetry": "1.9.1",
         "@silvia-odwyer/photon": "0.3.3",
         "diff": "8.0.4",
       },
@@ -282,10 +255,10 @@
     },
     "packages/env": {
       "name": "@earendil-works/pi-env",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "dependencies": {
-        "@earendil-works/chord": "1.8.0",
-        "@earendil-works/pi-durable": "1.8.0",
+        "@earendil-works/chord": "1.9.1",
+        "@earendil-works/pi-durable": "1.9.1",
       },
       "devDependencies": {
         "vitest": "4.1.12",
@@ -293,10 +266,10 @@
     },
     "packages/evals": {
       "name": "@earendil-works/pi-evals",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "devDependencies": {
-        "@earendil-works/pi-ai": "1.8.0",
-        "@earendil-works/pi-coding-agent": "1.8.0",
+        "@earendil-works/pi-ai": "1.9.1",
+        "@earendil-works/pi-coding-agent": "1.9.1",
         "@types/node": "22.19.19",
         "@vitest-evals/core": "0.15.0",
         "vitest": "4.1.12",
@@ -305,9 +278,9 @@
     },
     "packages/mcp": {
       "name": "@earendil-works/pi-mcp",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "dependencies": {
-        "@earendil-works/pi-schema": "1.8.0",
+        "@earendil-works/pi-schema": "1.9.1",
         "cross-spawn": "7.1.2",
       },
       "devDependencies": {
@@ -317,7 +290,7 @@
     },
     "packages/schema": {
       "name": "@earendil-works/pi-schema",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "devDependencies": {
         "@cfworker/json-schema": "4.1.1",
         "@oh-my-pi/omptype": "18.13.3",
@@ -331,7 +304,7 @@
     },
     "packages/telemetry": {
       "name": "@earendil-works/pi-telemetry",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "devDependencies": {
         "@types/node": "22.19.19",
         "vitest": "4.1.12",
@@ -339,7 +312,7 @@
     },
     "packages/tui": {
       "name": "@earendil-works/pi-tui",
-      "version": "1.8.0",
+      "version": "1.9.1",
       "dependencies": {
         "get-east-asian-width": "1.6.0",
         "marked": "18.0.11",
@@ -411,9 +384,9 @@
 
     "@babel/runtime": ["@babel/runtime@7.29.7", "", {}, "sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw=="],
 
-    "@base-ui/react": ["@base-ui/react@1.8.0", "", { "dependencies": { "@babel/runtime": "^7.29.7", "@base-ui/utils": "0.4.0", "@floating-ui/react-dom": "^2.1.9", "@floating-ui/utils": "^0.2.12", "use-sync-external-store": "^1.6.0" }, "peerDependencies": { "@date-fns/tz": "^1.2.0", "@types/react": "^17 || ^18 || ^19", "date-fns": "^4.0.0", "react": "^17 || ^18 || ^19", "react-dom": "^17 || ^18 || ^19" }, "optionalPeers": ["@date-fns/tz", "@types/react", "date-fns"] }, "sha512-P0/1sxo6SBVZOklKMIedvTWqw2s2IQzi9x5bIVsXu980cuSOD4NeuRSs+/L7LZQfDkZP/uRZyGPyfFl/B1oH+Q=="],
+    "@base-ui/react": ["@base-ui/react@1.9.0", "", { "dependencies": { "@babel/runtime": "^7.29.7 || ^8.0.0", "@base-ui/utils": "0.5.0", "@floating-ui/react-dom": "^2.1.9", "@floating-ui/utils": "^0.2.12", "use-sync-external-store": "^1.7.0" }, "peerDependencies": { "@date-fns/tz": "^1.2.0", "@types/react": "^17 || ^18 || ^19", "date-fns": "^4.0.0", "react": "^17 || ^18 || ^19", "react-dom": "^17 || ^18 || ^19" }, "optionalPeers": ["@date-fns/tz", "@types/react", "date-fns"] }, "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="],
 
-    "@base-ui/utils": ["@base-ui/utils@0.4.0", "", { "dependencies": { "@babel/runtime": "^7.29.7", "@floating-ui/utils": "^0.2.12", "reselect": "^5.2.0", "use-sync-external-store": "^1.6.0" }, "peerDependencies": { "@types/react": "^17 || ^18 || ^19", "react": "^17 || ^18 || ^19", "react-dom": "^17 || ^18 || ^19" }, "optionalPeers": ["@types/react"] }, "sha512-bO9fz25kKtPf+aZVyfQrC0PDmJdmVni31W2hCS5/Owb+inwdIL3XU26pCPRPlt4LSxZrBgLwubXQXQlKaFEZzw=="],
+    "@base-ui/utils": ["@base-ui/utils@0.5.0", "", { "dependencies": { "@babel/runtime": "^7.29.7 || ^8.0.0", "@floating-ui/utils": "^0.2.12", "reselect": "^5.3.0", "use-sync-external-store": "^1.7.0" }, "peerDependencies": { "@types/react": "^17 || ^18 || ^19", "react": "^17 || ^18 || ^19", "react-dom": "^17 || ^18 || ^19" }, "optionalPeers": ["@types/react"] }, "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="],
 
     "@biomejs/biome": ["@biomejs/biome@2.3.5", "", { "optionalDependencies": { "@biomejs/cli-darwin-arm64": "2.3.5", "@biomejs/cli-darwin-x64": "2.3.5", "@biomejs/cli-linux-arm64": "2.3.5", "@biomejs/cli-linux-arm64-musl": "2.3.5", "@biomejs/cli-linux-x64": "2.3.5", "@biomejs/cli-linux-x64-musl": "2.3.5", "@biomejs/cli-win32-arm64": "2.3.5", "@biomejs/cli-win32-x64": "2.3.5" }, "bin": { "biome": "bin/biome" } }, "sha512-HvLhNlIlBIbAV77VysRIBEwp55oM/QAjQEin74QQX9Xb259/XP/D5AGGnZMOyF1el4zcvlNYYR3AyTMUV3ILhg=="],
 
@@ -471,21 +444,19 @@
 
     "@earendil-works/chord": ["@earendil-works/chord@workspace:packages/chord"],
 
-    "@earendil-works/design-tokens": ["@earendil-works/design-tokens@0.1.2", "", {}, "sha512-En8tLfFF9jasWAiqnSBNbrqhWS7e1Q/pRF4++i2g4LEvgRxNVq5apFPkK9e3qmAkRlVeQWMHXlygVRi+hlTkfw=="],
+    "@earendil-works/design-tokens": ["@earendil-works/design-tokens@0.1.3", "", {}, "sha512-JFhJYlJrO3vMv98VNUIoi4RtDhDapvA4FkDTrVeooNS/nmMR9AwQ5ov9NQEUZRfrGLOkhvwc5uSAxZDj3XP2nQ=="],
 
     "@earendil-works/elanor-fonts": ["@earendil-works/elanor-fonts@0.1.0", "", {}, "sha512-FumYoWIhXt8NHIwY8Ku0TecJox0aZ9rcGgu11sgOUhCPREgVkFS3C1Obo7FgT8IdqlFhzG87ryzx7bg5UPpVpQ=="],
 
     "@earendil-works/elanor-icons-react": ["@earendil-works/elanor-icons-react@0.1.0", "", { "peerDependencies": { "react": "^18.0.0 || ^19.0.0" } }, "sha512-Ri6xEWAvuhbKWgKcjphhxOMGAISKAyCAttQx4qlxflSORnGc0nPCA8pD0LsmmSCpdi/GmSJwUibPkwC0xn9BrQ=="],
 
-    "@earendil-works/elanor-react": ["@earendil-works/elanor-react@0.1.4", "", { "dependencies": { "@base-ui/react": "1.8.0", "@earendil-works/elanor-icons-react": "0.1.0" }, "peerDependencies": { "@earendil-works/design-tokens": "^0.1.2", "react": "^19.2.0", "react-dom": "^19.2.0" } }, "sha512-of5wbZw+txpAHuI6r3ZbdWN14bV2mbGgUVOzF7X7NWPhXE1ix4q1E2+iWV9GpIvXBl89OR6jFUoFckc6Q37S3Q=="],
+    "@earendil-works/elanor-react": ["@earendil-works/elanor-react@0.1.6", "", { "dependencies": { "@base-ui/react": "1.9.0", "@earendil-works/elanor-icons-react": "0.1.0" }, "peerDependencies": { "@earendil-works/design-tokens": "^0.1.3", "react": "^19.2.0", "react-dom": "^19.2.0" } }, "sha512-RaUvTyksZQfte2xFieiGL6Ul+40QUUNxQUJfFpvMxpj/ZYntLzSTSE6jUn0v2OzFMgdW/jLK0wqqZm4wpR6Zfg=="],
 
     "@earendil-works/gondolin": ["@earendil-works/gondolin@0.14.0", "", { "dependencies": { "cbor2": "^2.3.0", "ssh2": "^1.17.0", "undici": "^6.29.0" }, "optionalDependencies": { "@earendil-works/gondolin-krun-runner-darwin-arm64": "0.14.0", "@earendil-works/gondolin-krun-runner-linux-x64": "0.14.0" }, "bin": { "gondolin": "dist/bin/gondolin.js" } }, "sha512-MSw+EGcqFJeyKHdXEfm+nMRr74ytT4x8DGIohav0oPCHeVQAB9AajquM94cv2xqvIU3VDAaZZVC07IXsOY6OVQ=="],
 
     "@earendil-works/gondolin-krun-runner-darwin-arm64": ["@earendil-works/gondolin-krun-runner-darwin-arm64@0.14.0", "", { "os": "darwin", "cpu": "arm64", "bin": { "gondolin-krun-runner": "bin/gondolin-krun-runner" } }, "sha512-fvuhz1CZPaEbmXC0luZoXd1obAb0bjaaGJz33Jo63bhMlosYunAahItakh7cU0dnTlNFzufOSnpGOPqtuYjnpQ=="],
 
     "@earendil-works/gondolin-krun-runner-linux-x64": ["@earendil-works/gondolin-krun-runner-linux-x64@0.14.0", "", { "os": "linux", "cpu": "x64", "bin": { "gondolin-krun-runner": "bin/gondolin-krun-runner" } }, "sha512-91iw4smoOH/yOoAuQS6N2UZOxqSFwRhtk8rTyrokXBoWiWcveAzg4kHvnLcm40ZlNrWwzIDFrere4bkZeGDQcA=="],
-
-    "@earendil-works/p3": ["@earendil-works/p3@workspace:apps/p3"],
 
     "@earendil-works/p4": ["@earendil-works/p4@workspace:apps/p4"],
 
@@ -1021,7 +992,7 @@
 
     "magic-string": ["magic-string@0.30.21", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.5" } }, "sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ=="],
 
-    "marked": ["marked@18.0.11", "", { "bin": { "marked": "bin/marked.js" } }, "sha512-HnslJfsZkRPBDJRHvVtAaWlZHEpSu7u8LgQuJCELjRKuWR+hpq4A7sLq3p8HaI9ypVoXDXxV34CsQJEe1+J5Aw=="],
+    "marked": ["marked@18.3.0", "", { "bin": { "marked": "bin/marked.js" } }, "sha512-ed8zmPXlBb3UfGXN5iHMQyMhFpdqLgoV5umUXx/Q1R+FW3q8VpqpyoKUwlENL9appo2UMvNLURDVaT3AMOryGA=="],
 
     "marked-cjk-friendly": ["marked-cjk-friendly@0.1.2", "", { "peerDependencies": { "marked": ">=15.0.0" } }, "sha512-GUj8HjiEbur9yhgUo52FBgKizggF1QtT6gVdrYdWW6ZB4lVVjgS3EyyXPyfyRD0V4ghGRPlO7MO80rgSWbm0eA=="],
 
@@ -1228,6 +1199,10 @@
     "@discordjs/ws/@discordjs/collection": ["@discordjs/collection@2.1.1", "", {}, "sha512-LiSusze9Tc7qF03sLCujF5iZp7K+vRNEDBZ86FT9aQAv3vxMLihUvKvpsCWiQ2DJq1tVckopKm1rxomgNUc9hg=="],
 
     "@earendil-works/gondolin/undici": ["undici@6.29.1", "", {}, "sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA=="],
+
+    "@earendil-works/pi-coding-agent/marked": ["marked@18.0.11", "", { "bin": { "marked": "bin/marked.js" } }, "sha512-HnslJfsZkRPBDJRHvVtAaWlZHEpSu7u8LgQuJCELjRKuWR+hpq4A7sLq3p8HaI9ypVoXDXxV34CsQJEe1+J5Aw=="],
+
+    "@earendil-works/pi-tui/marked": ["marked@18.0.11", "", { "bin": { "marked": "bin/marked.js" } }, "sha512-HnslJfsZkRPBDJRHvVtAaWlZHEpSu7u8LgQuJCELjRKuWR+hpq4A7sLq3p8HaI9ypVoXDXxV34CsQJEe1+J5Aw=="],
 
     "@types/cross-spawn/@types/node": ["@types/node@24.12.4", "", { "dependencies": { "undici-types": "~7.16.0" } }, "sha512-GUUEShf+PBCGW2KaXwcIt3Yk+e3pkKwWKb9GSyM9WQVE+ep2jzmHdGsHzu4wgcZy5fN9FBdVzjpBQsYlpfpgLA=="],
 
