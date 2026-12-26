@@ -22,18 +22,18 @@ let
     "x86_64-linux" = "bun-linux-x64";
   };
 
-  version = "1.11.0";
+  version = "1.12.0";
 
   src = fetchFromGitHub {
     owner = "earendil-works";
     repo = "pi";
     rev = "v${version}";
-    hash = "sha256-mpYCgSricM4sIPjjlb88CszuQAwZXpFoWERLAKnA3MI=";
+    hash = "sha256-ivbJVyL22LtbPofPM7DuOa0G54Vq6iHL6gAtwnRBVfk=";
   };
 
   aiData = fetchurl {
     url = "https://registry.npmjs.org/@earendil-works/pi-ai/-/pi-ai-${version}.tgz";
-    hash = "sha256-sczS9723h+2NfuclXnNUppH5oKYQit28ZjfvdRRT7gE=";
+    hash = "sha256-3qgR1nWpa3LXD3V+3Vzp/dV8MUt/qiAqxXDSZFMonAM=";
   };
 
   bunLock = ./package-src.bun.lock;
@@ -75,7 +75,7 @@ let
 
     outputHashMode = "recursive";
     outputHashAlgo = "sha256";
-    outputHash = "sha256-+eyTUYxxNlv9LkcZjiX+elxLAL9csvc7GaYxhnVLc18=";
+    outputHash = "sha256-77pvIyMrPbD1O3K0idpgRkA+aGvKkRYAphbvdzFZ0FY=";
   };
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
